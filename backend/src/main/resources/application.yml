@@ -1,0 +1,13 @@
+spring:
+  application:
+    name: whiteboard-backend
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/whiteboard
+
+jwt:
+  secret: a-very-secret-key-that-should-be-long-enough-for-hs256-algorithm-to-sign-jwt-tokens-securely
+  expirationSec: 86400
+
+server:
+  port: 8080
